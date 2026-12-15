@@ -1,4 +1,4 @@
-# 💫 About Me
+# About me
 
 👨‍💻 Developer & Cybersecurity Student<br>
 🔭 Building **open-source & security projects**<br>
@@ -11,35 +11,31 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=LayerByte\&style=for-the-badge\&label=VIEWS\&color=181717)
-![GitHub Stars](https://img.shields.io/github/stars/LayerByte?style=for-the-badge\&logo=github\&logoColor=white\&label=STARS\&color=181717)
+![Profile Views](https://komarev.com/ghpvc/?username=wqzx0\&style=for-the-badge\&label=VIEWS\&color=181717)
+![GitHub Stars](https://img.shields.io/github/stars/wqzx0?style=for-the-badge\&logo=github\&logoColor=white\&label=STARS\&color=181717)
 
 </div>
 
 ---
 
-# 💻 Tech Stack
+## Tech stack
 
-### 👨‍💻 Languages
+### Languages
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge\&logo=csharp\&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8.svg?style=for-the-badge\&logo=go\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330.svg?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge\&logo=php\&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72.svg?style=for-the-badge\&logo=lua\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-
-<h2 data-importer="text" align="left"></h2>
-
-
+![Python](https://img.shields.io/badge/Python-555555?style=flat)
+![C++](https://img.shields.io/badge/C++-555555?style=flat)
+![C#](https://img.shields.io/badge/C%23-555555?style=flat)
+![Go](https://img.shields.io/badge/Go-555555?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-555555?style=flat)
+![PHP](https://img.shields.io/badge/PHP-555555?style=flat)
+![Lua](https://img.shields.io/badge/Lua-555555?style=flat)
+![HTML5](https://img.shields.io/badge/HTML5-555555?style=flat)
+![CSS3](https://img.shields.io/badge/CSS3-555555?style=flat)
 
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LayerByte/LayerByte/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LayerByte/LayerByte/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/LayerByte/LayerByte/pacman-output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
 </picture>
