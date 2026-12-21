@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">WQZX — Developer and Cybersecurity Student</title>
+  <desc id="desc">Monochrome WQZX banner with the GitHub username wqzx0.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#161618"/>
+      <stop offset="1" stop-color="#09090b"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".045"/>
+    </pattern>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop stop-color="#a1a1aa"/><stop offset="1" stop-color="#27272a"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="318" rx="14" fill="url(#background)" stroke="#303034" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="316" rx="13" fill="url(#grid)"/>
+  <g fill="none" stroke="#55555c" stroke-width="1.5" opacity=".55">
+    <path d="M1020 0v67l-110 110v143M1110 0v102l-115 115v103M1200 0v139l-95 95v86"/>
+    <path d="M1280 56h-142l-94 94H900M1280 239h-108l-40 40H866"/>
+    <circle cx="910" cy="177" r="5" fill="#121214"/>
+    <circle cx="1044" cy="150" r="5" fill="#121214"/>
+    <circle cx="1132" cy="279" r="5" fill="#121214"/>
+  </g>
+  <path d="M42 43h38M42 43v38M1238 277h-38M1238 277v-38" fill="none" stroke="#77777d" stroke-width="2"/>
+  <g font-family="'DejaVu Sans',Arial,sans-serif">
+    <text x="84" y="134" font-size="90" font-weight="800" letter-spacing="9" fill="#fafafa">WQZX</text>
+    <text x="89" y="179" font-size="22" font-weight="500" letter-spacing="2.4" fill="#b9b9be">DEVELOPER / CYBERSECURITY STUDENT</text>
+    <path d="M89 207H691" stroke="url(#line)" stroke-width="1.5"/>
+    <text x="89" y="251" font-family="'DejaVu Sans Mono',monospace" font-size="23" letter-spacing="1" fill="#e4e4e7">@wqzx0</text>
+  </g>
+  <g transform="translate(1032 88)" fill="none" stroke="#d4d4d8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M82 0 154 41v82l-72 41-72-41V41Z" stroke-width="2" opacity=".72"/>
+    <path d="M39 59 59 109 82 66 105 109 125 59" stroke-width="7"/>
+    <path d="M64 133h36" stroke-width="2" opacity=".5"/>
+  </g>
+</svg>
