@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.png" alt="WQZX profile banner" width="100%" />
+<img src="./assets/wqzx-banner.svg" alt="WQZX profile banner" width="100%" />
 
 # WQZX
 
