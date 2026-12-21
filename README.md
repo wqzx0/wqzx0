@@ -73,13 +73,3 @@ Explore more work in my **[repositories](https://github.com/wqzx0?tab=repositori
 </picture>
 
 </div>
-
-## Connect
-
-I'm always interested in learning, sharing ideas, and contributing to thoughtful open-source projects.
-
-**[GitHub repositories](https://github.com/wqzx0?tab=repositories)** · **[Discussions & issues](https://github.com/wqzx0/NetScope/issues)**
-
----
-
-<div align="center"><sub>Made with curiosity, persistence, and a focus on continuous improvement.</sub></div>
