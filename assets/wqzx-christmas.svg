@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 240" width="1000" height="240">
+<title>WQZX • Merry Christmas</title>
+<defs>
+<radialGradient id="sky"><stop stop-color="#21433f"/><stop offset="1" stop-color="#09141a"/></radialGradient>
+<path id="pine" d="M0 -150L-26 -91L-14 -96L-40 -48L-22 -55L-53 0H53L22 -55L40 -48L14 -96L26 -91Z"/>
+<pattern id="snow" width="157" height="109" patternUnits="userSpaceOnUse"><g fill="white"><circle cx="18" cy="33" r="1.6"/><circle cx="91" cy="79" r="1"/><circle cx="49" cy="91" r="2"/><circle cx="124" cy="17" r="1.2"/><circle cx="149" cy="56" r=".9"/></g></pattern>
+<style>@media (prefers-reduced-motion:no-preference){#flakes{animation:fall 10s linear infinite}@keyframes fall{to{transform:translateY(109px)}}}</style>
+</defs>
+<rect width="1000" height="240" fill="url(#sky)"/>
+<path fill="#31504e" d="M0 123Q250 264 510 211T1000 134V240H0Z"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(0 190) scale(1.2)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(47 194) scale(0.65)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(94 198) scale(0.95)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(141 202) scale(0.5)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(188 206) scale(0.75)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(235 210) scale(0.41)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(282 214) scale(0.32)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(32 231) scale(1.2)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(79 235) scale(0.65)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(126 239) scale(0.95)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(173 243) scale(0.5)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(220 247) scale(0.75)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(267 251) scale(0.41)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(314 255) scale(0.32)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(1000 190) scale(1.2)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(953 194) scale(0.65)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(906 198) scale(0.95)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(859 202) scale(0.5)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(812 206) scale(0.75)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(765 210) scale(0.41)"/>
+<use xlink:href="#pine" fill="#39605a" transform="translate(718 214) scale(0.32)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(968 231) scale(1.2)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(921 235) scale(0.65)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(874 239) scale(0.95)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(827 243) scale(0.5)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(780 247) scale(0.75)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(733 251) scale(0.41)"/>
+<use xlink:href="#pine" fill="#0c2527" transform="translate(686 255) scale(0.32)"/>
+<path fill="#dbe9eb" d="M0 204Q165 239 420 224T800 219Q900 228 1000 198V240H0Z"/>
+<rect id="flakes" y="-109" width="1000" height="349" fill="url(#snow)" opacity=".68"/>
+<g text-anchor="middle" font-family="monospace" font-weight="bold"><text x="506" y="133" font-size="96" letter-spacing="12" fill="white">WQZX</text><text x="502" y="177" font-size="21" letter-spacing="5" fill="#ffda98">MERRY CHRISTMAS</text></g>
+<g transform="translate(592 62) rotate(13)"><path fill="#cf3744" d="M-31 6Q-15 -54 34 -13L44 0L18 -8L24 6Z"/><rect x="-35" width="64" height="13" rx="6" fill="white"/><circle cx="44" cy="1" r="8" fill="white"/></g>
+</svg>
