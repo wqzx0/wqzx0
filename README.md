@@ -1,75 +1,48 @@
 <div align="center">
 
-<img src="./assets/wqzx-banner.svg" alt="WQZX profile banner" width="100%" />
+<img src="./assets/wqzx-banner.svg" alt="WQZX banner" width="100%" />
 
-# WQZX
+### Developer & Cybersecurity Student
 
-**Software Developer · Cybersecurity Student · Open-Source Builder**
+Building open-source tools for security, networking, and development.
 
-*Building practical tools for security, networking, and everyday development.*
-
-[![Profile Views](https://komarev.com/ghpvc/?username=wqzx0&style=flat-square&label=PROFILE%20VIEWS&color=555555)](https://github.com/wqzx0)
-[![GitHub](https://img.shields.io/badge/GitHub-wqzx0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wqzx0?tab=repositories)
-[![Open Source](https://img.shields.io/badge/Focus-Open%20Source-444444?style=flat-square)](https://github.com/wqzx0?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-wqzx0-303030?style=flat-square&logo=github&logoColor=white)](https://github.com/wqzx0?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=wqzx0&style=flat-square&label=Views&color=555555)](https://github.com/wqzx0)
 
 </div>
 
----
+## About
 
-## About me
+I'm **WQZX**, a developer and cybersecurity student from the Czech Republic. I focus on **Python, Go, Linux, networking, and web security**, and enjoy building practical open-source utilities.
 
-I'm **WQZX**, a developer and cybersecurity student from the **Czech Republic**. I enjoy turning ideas into practical software, especially command-line tools, network utilities, and defensive security projects.
+## Stack
 
-- **Currently focused on:** Python, Go, Linux, networking, and web application security.
-- **Interested in:** Ethical hacking, security automation, TLS, and building reliable developer tools.
-- **What I build:** Open-source utilities for learning, diagnostics, and security research.
-- **Open to:** Learning with other developers, constructive feedback, and open-source collaboration.
+**Languages:** Python · Go · JavaScript · C++ · Lua  
+**Tools:** Linux · Git · Docker · VS Code  
+**Interests:** Ethical hacking · Network diagnostics · Security automation
 
-> I believe the best way to learn is to build, test, understand, and improve.
+## Projects
 
-## Tech stack
+- **[NetScope](https://github.com/wqzx0/NetScope)** — Network diagnostics and security checks.
+- **[certwatch](https://github.com/wqzx0/certwatch)** — TLS certificate monitoring.
+- **[ZeroSentinel](https://github.com/wqzx0/ZeroSentinel)** — Sensitive-data exposure detection.
+- **[TokenChecker](https://github.com/wqzx0/TokenChecker)** — Educational token-checking utility.
 
-**Languages**
+[View all repositories](https://github.com/wqzx0?tab=repositories)
 
-![Python](https://img.shields.io/badge/Python-3B3B3B?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-3B3B3B?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-3B3B3B?style=flat-square&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-3B3B3B?style=flat-square&logo=sharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-3B3B3B?style=flat-square&logo=javascript&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-3B3B3B?style=flat-square&logo=lua&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-3B3B3B?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-3B3B3B?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-3B3B3B?style=flat-square&logo=css3&logoColor=white)
+<details>
+<summary><b>GitHub activity</b></summary>
 
-**Tools & environments**
-
-![Linux](https://img.shields.io/badge/Linux-555555?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-555555?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-555555?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-555555?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-555555?style=flat-square&logo=gnubash&logoColor=white)
-
-**Security interests:** Web security · Network diagnostics · TLS/HTTPS · Secret detection · Defensive tooling
-
-## Featured projects
-
-| Project | What it explores | Stack |
-| :-- | :-- | :-- |
-| **[NetScope](https://github.com/wqzx0/NetScope)** | Network diagnostics and defensive security checks | Python |
-| **[certwatch](https://github.com/wqzx0/certwatch)** | Monitoring TLS certificate expiration | Go |
-| **[ZeroSentinel](https://github.com/wqzx0/ZeroSentinel)** | Detecting sensitive-data exposure in web applications | Python |
-| **[TokenChecker](https://github.com/wqzx0/TokenChecker)** | Educational, offline token-checking utility | Go |
-
-Explore more work in my **[repositories](https://github.com/wqzx0?tab=repositories)**.
-
-## GitHub activity
+<br>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man GitHub contribution graph" src="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
 </picture>
 
 </div>
+
+</details>
