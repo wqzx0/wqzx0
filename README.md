@@ -1,48 +1,25 @@
 <div align="center">
 
-<img src="./assets/wqzx-banner.svg" alt="WQZX banner" width="100%" />
+<img src="https://github.com/wqzx0.png" width="23%" align="right" alt="WQZX avatar" />
 
-### Developer & Cybersecurity Student
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=480&lines=Hello%2C+I'm+WQZX;Developer+%26+Security+Student" width="72%" alt="Animated WQZX introduction" />
 
-Building open-source tools for security, networking, and development.
+<br><br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-wqzx0-303030?style=flat-square&logo=github&logoColor=white)](https://github.com/wqzx0?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=wqzx0&style=flat-square&label=Views&color=555555)](https://github.com/wqzx0)
-
-</div>
-
-## About
-
-I'm **WQZX**, a developer and cybersecurity student from the Czech Republic. I focus on **Python, Go, Linux, networking, and web security**, and enjoy building practical open-source utilities.
-
-## Stack
-
-**Languages:** Python · Go · JavaScript · C++ · Lua  
-**Tools:** Linux · Git · Docker · VS Code  
-**Interests:** Ethical hacking · Network diagnostics · Security automation
-
-## Projects
-
-- **[NetScope](https://github.com/wqzx0/NetScope)** — Network diagnostics and security checks.
-- **[certwatch](https://github.com/wqzx0/certwatch)** — TLS certificate monitoring.
-- **[ZeroSentinel](https://github.com/wqzx0/ZeroSentinel)** — Sensitive-data exposure detection.
-- **[TokenChecker](https://github.com/wqzx0/TokenChecker)** — Educational token-checking utility.
-
-[View all repositories](https://github.com/wqzx0?tab=repositories)
-
-<details>
-<summary><b>GitHub activity</b></summary>
+<pre>
+💻 Developer • Cybersecurity Student
+🛡️ Ethical Hacking • Web Security • Networking
+⚙️ Python • Go • Linux • Open Source
+🌍 Czech Republic
+</pre>
 
 <br>
 
-<div align="center">
+<a href="https://github.com/wqzx0?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-303030?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" /></a>
+<img src="https://komarev.com/ghpvc/?username=wqzx0&style=for-the-badge&label=PROFILE+VIEWS&color=303030" alt="Profile views" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
-  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/wqzx0/wqzx0/pacman-output/pacman-contribution-graph.svg">
-</picture>
+<br><br>
+
+<sub>Building practical tools. Learning something new every day.</sub>
 
 </div>
-
-</details>
