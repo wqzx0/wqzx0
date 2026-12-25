@@ -3,7 +3,7 @@
 <br>
 <img src="https://img.shields.io/github/stars/wqzx0?style=for-the-badge&labelColor=090909&color=090909&label=Stars" alt="GitHub stars" />
 <img src="https://img.shields.io/github/followers/wqzx0?style=for-the-badge&labelColor=090909&color=090909&label=Followers" alt="GitHub followers" />
-<img src="https://komarev.com/ghpvc/?username=wqzx0&style=for-the-badge&label=PROFILE+VIEWS&color=000000&labelColor=000000" alt="Profile views" />
+<img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dwqzx0%26style%3Dflat&query=(%2F%2F*%5Blocal-name()%3D%27text%27%5D)%5Blast()%5D&style=for-the-badge&label=PROFILE+VIEWS&labelColor=090909&color=090909" alt="Profile views" />
 </div>
 
 <h2 align="center">About Me</h2>
