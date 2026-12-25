@@ -3,7 +3,7 @@
 <br>
 <img src="https://img.shields.io/github/stars/wqzx0?style=for-the-badge&labelColor=090909&color=090909&label=Stars" alt="GitHub stars" />
 <img src="https://img.shields.io/github/followers/wqzx0?style=for-the-badge&labelColor=090909&color=090909&label=Followers" alt="GitHub followers" />
-<img src="https://komarev.com/ghpvc/?username=wqzx0&style=for-the-badge&label=PROFILE+VIEWS&color=AC3443" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=wqzx0&style=for-the-badge&label=PROFILE+VIEWS&color=000000&labelColor=000000" alt="Profile views" />
 </div>
 
 <h2 align="center">About Me</h2>
@@ -44,4 +44,4 @@ A browser homepage that keeps my development and security bookmarks one click aw
 
 <h2 align="center">Contributions</h2>
 
-<img width="100%" alt="WQZX’s recent GitHub contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=wqzx0&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=808080&hide_border=true&hide_title=true" />
+<a href="https://github.com/wqzx0?tab=overview"><img width="100%" alt="82 commits from December 12 to 25, 2026" src="./assets/commits-dec-2026.svg" /></a>
