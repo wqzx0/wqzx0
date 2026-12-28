@@ -1,4 +1,4 @@
-<img src="./assets/ink.png" width="100%" alt="WQZX — samurai in black ink" />
+<img src="./assets/mountains.svg" width="100%" alt="WQZX — mountain ridges in mist" />
 
 <p align="center">
   <a href="https://wqzx0.vercel.app">Portfolio</a> &nbsp;·&nbsp;
