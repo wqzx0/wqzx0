@@ -16,9 +16,9 @@ I build command-line tools in **Python** and **Go** to troubleshoot networks and
 
 | Project | What you can do | Built with |
 | :--- | :--- | :--- |
-| [**NetScope**](https://github.com/wqzx0/NetScope) | Run network diagnostics and calculate subnet ranges without installing extra packages. | Python |
-| [**Certwatch**](https://github.com/wqzx0/certwatch) | Check certificate chains and flag certificates that expire soon. | Go |
-| [**Secretcheck**](https://github.com/wqzx0/secretcheck) | Find possible secrets in local files without printing their values. | Python |
-| [**Startpage**](https://github.com/wqzx0/startpage) | Open a minimal browser homepage with a live clock and bookmarks grouped by category. | HTML, CSS, JS |
+| [**GitWrap**](https://github.com/wqzx0/GitWrap) | Turn your GitHub activity into an interactive year in review with shareable cards. | — |
+| [**PyFoundry**](https://github.com/wqzx0/PyFoundry) | Package Python scripts as Windows executables using a desktop interface for PyInstaller. | Python |
+| [**ReadForge**](https://github.com/wqzx0/ReadForge) | Build a GitHub README with drag-and-drop sections, custom badges and a live Markdown preview. | TypeScript |
+| [**ShotForge**](https://github.com/wqzx0/ShotForge) | Annotate screenshots, add backgrounds and window frames, and export high-resolution images. | TypeScript |
 
 > “I’ll just write a quick script” is usually how I end up with another repository.
