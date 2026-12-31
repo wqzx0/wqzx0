@@ -8,17 +8,42 @@
 
 ## Hey, I'm WQZX.
 
-I'm a developer and cybersecurity student from Czechia. I like figuring out what happens between typing a URL and seeing a page load, especially when something goes wrong.
+I'm a developer and cybersecurity student from Czechia. I build tools that help developers package Windows apps, write documentation and share their work.
 
-I build command-line tools in **Python** and **Go** to troubleshoot networks and inspect TLS certificates. I also write **Lua** scripts for FiveM.
+I'm also curious about what happens between typing a URL and seeing a page load. My projects include [NetScope](https://github.com/wqzx0/NetScope) for network diagnostics in Python and [Certwatch](https://github.com/wqzx0/certwatch) for inspecting TLS certificates in Go.
 
 ## Featured projects
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| [**GitWrap**](https://github.com/wqzx0/GitWrap) | Turn your GitHub activity into an interactive year in review with shareable cards. | — |
-| [**PyFoundry**](https://github.com/wqzx0/PyFoundry) | Package Python scripts as Windows executables using a desktop interface for PyInstaller. | Python |
-| [**ReadForge**](https://github.com/wqzx0/ReadForge) | Build a GitHub README with drag-and-drop sections, custom badges and a live Markdown preview. | TypeScript |
-| [**ShotForge**](https://github.com/wqzx0/ShotForge) | Annotate screenshots, add backgrounds and window frames, and export high-resolution images. | TypeScript |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wqzx0/GitWrap"><img src="https://raw.githubusercontent.com/wqzx0/GitWrap/main/docs/preview.png" width="100%" alt="GitWrap username search and contribution ribbon" /></a>
+      <p><a href="https://github.com/wqzx0/GitWrap"><strong>GitWrap</strong></a> &nbsp;·&nbsp; TypeScript</p>
+      <p>Explore a year of GitHub activity and export a recap card.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wqzx0/PyFoundry"><img src="https://raw.githubusercontent.com/wqzx0/PyFoundry/main/preview.png" width="100%" alt="PyFoundry build settings and console" /></a>
+      <p><a href="https://github.com/wqzx0/PyFoundry"><strong>PyFoundry</strong></a> &nbsp;·&nbsp; Python · PySide6</p>
+      <p>Build Windows executables and inspect the PyInstaller command before you run it.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wqzx0/ReadForge"><img src="https://raw.githubusercontent.com/wqzx0/ReadForge/main/docs/preview.png" width="100%" alt="ReadForge editor with live Markdown preview" /></a>
+      <p><a href="https://github.com/wqzx0/ReadForge"><strong>ReadForge</strong></a> &nbsp;·&nbsp; TypeScript</p>
+      <p>Edit Markdown and see your GitHub README update as you type.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/wqzx0/ShotForge"><img src="https://raw.githubusercontent.com/wqzx0/ShotForge/main/docs/preview.png" width="100%" alt="ShotForge screenshot editor with a window frame" /></a>
+      <p><a href="https://github.com/wqzx0/ShotForge"><strong>ShotForge</strong></a> &nbsp;·&nbsp; TypeScript</p>
+      <p>Frame and annotate screenshots in your browser without uploading them.</p>
+    </td>
+  </tr>
+</table>
 
-> “I’ll just write a quick script” is usually how I end up with another repository.
+### More tools
+
+- [**ThemeForge**](https://github.com/wqzx0/ThemeForge) lets you design a VS Code color theme in your browser and install it in your editor.
+- [**BannerForge**](https://github.com/wqzx0/BannerForge) lets you layer text and images to create profile headers and social previews.
+
+[Browse all repositories →](https://github.com/wqzx0?tab=repositories)
